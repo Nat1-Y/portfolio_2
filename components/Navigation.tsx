@@ -11,8 +11,8 @@ const links = [
     { href: "/", label: "Case #404", icon: Skull },
     { href: "#about", label: "Suspect", icon: User },
     { href: "#projects", label: "Evidence", icon: FolderOpen },
-    { href: "#modus-operandi", label: "Modus Operandi", icon: Briefcase },
-    { href: "#timeline", label: "Timeline", icon: FileText },
+    { href: "#skills", label: "Modus Operandi", icon: Briefcase },
+    { href: "#experience", label: "Timeline", icon: FileText },
 ];
 
 export default function Navigation() {

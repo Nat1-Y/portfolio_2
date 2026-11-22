@@ -3,8 +3,8 @@ import Navigation from "@/components/Navigation";
 import Hero from "@/components/Hero";
 import About from "@/components/About";
 import Evidence from "@/components/Evidence";
-import ModusOperandi from "@/components/ModusOperandi";
-import Timeline from "@/components/Timeline";
+import Skills from "@/components/Skills";
+import Experience from "@/components/Experience";
 
 
 export default function Home() {
@@ -19,8 +19,8 @@ export default function Home() {
 
       <About />
       <Evidence />
-      <ModusOperandi />
-      <Timeline />
+      <Skills />
+      <Experience />
     </main>
   );
 }
