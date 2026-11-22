@@ -93,7 +93,7 @@ export default function SuspectProfile() {
                         <div>
                             <h4 className="text-2xl font-bold border-b-2 border-black inline-block mb-4 font-sans">Background</h4>
                             <p className="leading-relaxed text-sm md:text-base">
-                                {profileData.profile}
+                                {profileData.about.join(" ")}
                             </p>
                         </div>
 
