@@ -4,7 +4,6 @@ export const profileData = {
   tagline: "Building modern web apps, APIs, and interactive experiences.",
   profile: "Full stack developer based in Addis Ababa, currently working at Syntax Software Solution. I build scalable web applications and APIs using modern JavaScript/TypeScript, and I also take on online freelance projects. I enjoy turning ideas into clean, reliable products with great UX.",
   contact: {
-    phone: "+251940830384",
     email: "Natiyohannes.2017@gmail.com",
     github: "https://github.com/Nat1-Y",
   },
@@ -42,7 +41,7 @@ export const profileData = {
       tech: ["Node.js", "React", "Nest.js", "Next.js", "Vite", "APIs", "Supabase", "Firebase"],
       achievements: [
         "Build websites and web apps for clients, focusing on clean UI, responsiveness, and performance.",
-        "Create and integrate APIs, third‑party services, and databases depending on project needs.",
+        "Create and integrate APIs, third-party services, and databases depending on project needs.",
         "Communicate clearly with clients, delivering milestones on time and iterating based on feedback."
       ]
     },
