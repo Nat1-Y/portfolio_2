@@ -9,7 +9,7 @@ import { cn } from "@/lib/utils";
 
 const links = [
     { href: "/", label: "Case #404", icon: Skull },
-    { href: "#suspect", label: "Suspect", icon: User },
+    { href: "#about", label: "Suspect", icon: User },
     { href: "#projects", label: "Evidence", icon: FolderOpen },
     { href: "#modus-operandi", label: "Modus Operandi", icon: Briefcase },
     { href: "#timeline", label: "Timeline", icon: FileText },

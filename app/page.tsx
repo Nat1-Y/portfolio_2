@@ -1,7 +1,7 @@
 import CustomCursor from "@/components/CustomCursor";
 import Navigation from "@/components/Navigation";
 import Hero from "@/components/Hero";
-import SuspectProfile from "@/components/SuspectProfile";
+import About from "@/components/About";
 import Evidence from "@/components/Evidence";
 import ModusOperandi from "@/components/ModusOperandi";
 import Timeline from "@/components/Timeline";
@@ -17,7 +17,7 @@ export default function Home() {
         <Hero />
       </div>
 
-      <SuspectProfile />
+      <About />
       <Evidence />
       <ModusOperandi />
       <Timeline />
