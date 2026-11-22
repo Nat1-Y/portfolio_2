@@ -60,7 +60,7 @@ function FeaturedProject() {
                             <span className="h-2.5 w-2.5 rounded-full bg-red-500/80" />
                             <span className="h-2.5 w-2.5 rounded-full bg-yellow-500/80" />
                             <span className="h-2.5 w-2.5 rounded-full bg-green-500/80" />
-                            <span className="ml-3 truncate font-mono text-[11px] text-zinc-500">SiteProof · side panel audit</span>
+                            <span className="ml-3 truncate font-mono text-[11px] text-zinc-400">SiteProof · side panel audit</span>
                         </div>
                         <div className="relative aspect-[16/10]">
                             <Image

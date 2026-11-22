@@ -44,7 +44,7 @@ export default function Contact() {
                 </div>
             </div>
 
-            <footer className="container mx-auto mt-24 flex flex-col items-center justify-between gap-2 px-4 text-sm text-zinc-500 sm:flex-row">
+            <footer className="container mx-auto mt-24 flex flex-col items-center justify-between gap-2 px-4 text-sm text-zinc-400 sm:flex-row">
                 <p>© {new Date().getFullYear()} {profileData.name}</p>
                 <p>Built with Next.js, Tailwind CSS and Framer Motion · Deployed on Vercel</p>
             </footer>

@@ -78,7 +78,7 @@ export default function Experience() {
                             </h3>
                             <p className="font-semibold text-zinc-200">{education.degree}</p>
                             <p className="text-sm text-zinc-400">{education.institution}</p>
-                            <p className="text-sm text-zinc-500">{education.location}</p>
+                            <p className="text-sm text-zinc-400">{education.location}</p>
                         </div>
                         <div className="rounded-xl border border-red-900/40 bg-red-950/10 p-6">
                             <h3 className="mb-2 font-bold text-white">What I&apos;m looking for</h3>

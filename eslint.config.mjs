@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Old Express version of the site, kept for reference only.
+    "_legacy_backup/**",
   ]),
 ]);
 

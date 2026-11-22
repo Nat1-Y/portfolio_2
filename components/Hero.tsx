@@ -39,7 +39,7 @@ export default function Hero() {
                 </h1>
 
                 <motion.p {...item(0.1)} className="mt-5 font-mono text-lg text-red-400 sm:text-2xl">
-                    {profileData.title} <span className="text-zinc-500">·</span>{" "}
+                    {profileData.title} <span className="text-zinc-400">·</span>{" "}
                     <span className="text-zinc-300">{profileData.stack.replaceAll(" · ", ", ")}</span>
                 </motion.p>
 
