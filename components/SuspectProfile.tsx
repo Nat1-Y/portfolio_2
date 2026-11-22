@@ -37,7 +37,7 @@ export default function SuspectProfile() {
                         >
                             <div className="aspect-[4/5] bg-gray-200 overflow-hidden grayscale contrast-125 hover:grayscale-0 transition-all duration-500 relative">
                                 <img
-                                    src="/Suspect_photo.JPG"
+                                    src="/natnael-yohannes.jpg"
                                     alt="Suspect Mugshot"
                                     className="w-full h-full object-cover"
                                 />

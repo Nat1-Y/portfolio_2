@@ -59,7 +59,7 @@ export default function Hero() {
             >
                 <div className="w-32 h-32 border border-dashed border-muted flex items-center justify-center rotate-3 overflow-hidden bg-card grayscale hover:grayscale-0 transition-all duration-500">
                     <img
-                        src="/Suspect_photo.JPG"
+                        src="/natnael-headshot.jpg"
                         alt="Suspect photo"
                         className="w-full h-full object-cover opacity-90"
                         loading="eager"
